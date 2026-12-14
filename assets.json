@@ -1,0 +1,293 @@
+[
+  
+    {
+      "id": "asset-1",
+      "branch": "AF",
+      "name": "B-21 Raider",
+      "type": "bomber",
+      "image": "images/b21.jpg",
+      "imageAlt": "Light gray flying-wing style aircraft in a hangar",
+      "aliases": [ "B21", "B-21", "raider" ]
+    },
+
+    {
+      "id": "asset-2",
+      "branch": "AF",
+      "name": "B-2 Spirit",
+      "type": "bomber",
+      "image": "images/b2.jpg",
+      "imageAlt": "Dark gray flying-wing style aircraft above the ocean",
+      "aliases": [ "B2", "B-2", "spirit" ]
+    },
+
+    {
+      "id": "asset-3",
+      "branch": "AF",
+      "name": "B-52 Stratofortress",
+      "type": "bomber",
+      "image": "images/b52.jpg",
+      "imageAlt": "Large, dark gray 8-turbine aircraft above the ocean",
+      "aliases": [ "B52", "B-52", "stratofortress" ]
+    },
+
+    {
+      "id": "asset-4",
+      "branch": "AF",
+      "name": "B-1 Lancer",
+      "type": "bomber",
+      "image": "images/b1.jpg",
+      "imageAlt": "Long gray 2-engine aircraft over water",
+      "aliases": [ "B1", "B-1", "lancer" ]
+    },
+
+    {
+      "id": "asset-5",
+      "branch": "AF",
+      "name": "F-15 Strike Eagle",
+      "type": "fighter",
+      "image": "images/f15.jpg",
+      "imageAlt": "Gray 2-engine 4th generation fighter jet over water",
+      "aliases": [ "F15", "F-15", "eagle", "strike eagle" ]
+    },
+
+    {
+      "id": "asset-6",
+      "branch": "AF",
+      "name": "F-16 Fighting Falcon",
+      "type": "fighter",
+      "image": "images/f16.jpg",
+      "imageAlt": "Gray single engine 4th generation fighter jet over the desert",
+      "aliases": [ "F16", "F-16", "falcon", "fighting faclon" ]
+    },
+
+    {
+      "id": "asset-7",
+      "branch": "AF",
+      "name": "F-22 Raptor",
+      "type": "fighter",
+      "image": "images/f22.jpg",
+      "imageAlt": "Gray 2-engine 5th generation stealth fighter jet",
+      "aliases": [ "F22", "F-22", "raptor" ]
+    },
+
+    {
+      "id": "asset-8",
+      "branch": "AF",
+      "name": "F-35 Lightning",
+      "type": "fighter",
+      "image": "images/f35.jpg",
+      "imageAlt": "Gray 5th generation fighter jet with 2 intakes and 1 thruster",
+      "aliases": [ "F35", "F-35", "lighting" ]
+    },
+
+    {
+      "id": "asset-9",
+      "branch": "AF",
+      "name": "C-5 Super Galaxy",
+      "type": "cargo",
+      "image": "images/c5.jpg",
+      "imageAlt": "Large gray 4-engine jet airliner flying over land",
+      "aliases": [ "C5", "C-5", "galaxy", "super galaxy" ]
+    },
+
+    {
+      "id": "asset-10",
+      "branch": "AF",
+      "name": "C-130 Hercules",
+      "type": "cargo",
+      "image": "images/c130.jpg",
+      "imageAlt": "Large gray 4-propeller aircraft flying through clouds",
+      "aliases": [ "C130", "C-130", "hercules" ]
+    },
+
+    {
+      "id": "asset-11",
+      "branch": "AF",
+      "name": "C-17 Globemaster",
+      "type": "cargo",
+      "image": "images/c17.jpg",
+      "imageAlt": "Large gray 4-engine jet airliner flying over land",
+      "aliases": [ "C17", "C-17", "globemaster" ]
+    },
+
+    {
+      "id": "asset-12",
+      "branch": "AF",
+      "name": "C-12 Huron",
+      "type": "cargo",
+      "image": "images/c12.jpg",
+      "imageAlt": "Small white propeller aircraft over clouds",
+      "aliases": [ "C12", "C-12", "huron" ]
+    },
+
+    {
+      "id": "asset-13",
+      "branch": "AF",
+      "name": "E-3 Sentry",
+      "type": "isr",
+      "image": "images/e3.jpg",
+      "imageAlt": "Large white jet with a black radar disc on the fuselage above the desert",
+      "aliases": [ "E3", "E-3", "sentry" ]
+    },
+
+    {
+      "id": "asset-14",
+      "branch": "AF",
+      "name": "MQ-9 Reaper",
+      "type": "isr",
+      "image": "images/mq9.jpg",
+      "imageAlt": "White fixed-wing aircraft with a rear propeller and underbelly missile",
+      "aliases": [ "MQ9", "MQ-9", "reaper" ]
+    },
+
+    {
+      "id": "asset-15",
+      "branch": "AF",
+      "name": "U-2 Dragon Lady",
+      "type": "isr",
+      "image": "images/u2.jpg",
+      "imageAlt": "Large black jet with a capsule on each wing above farmland",
+      "aliases": [ "U2", "U-2", "dragon lady" ]
+    },
+
+    {
+      "id": "asset-16",
+      "branch": "AF",
+      "name": "E-4 NAOC",
+      "type": "isr",
+      "image": "images/e4.jpg",
+      "imageAlt": "Large white jet airliner with a blue stripe above forest",
+      "aliases": [ "E4", "E-4", "naoc", "nightwatch", "national airborne operations center" ]
+    },
+
+    {
+      "id": "asset-17",
+      "branch": "AF",
+      "name": "AC-130 Ghostrider",
+      "type": "special operations",
+      "image": "images/ac130.jpg",
+      "imageAlt": "Dark gray 4-propeller aircraft firing side-mounted cannons",
+      "aliases": [ "AC130", "AC-130", "ghostrider" ]
+    },
+
+    {
+      "id": "asset-18",
+      "branch": "AF",
+      "name": "CV-22 Osprey",
+      "type": "special operations",
+      "image": "images/cv22.jpg",
+      "imageAlt": "White aircraft with 2 rotary propellers pointing upwards over the ocean",
+      "aliases": [ "CV22", "CV-22", "osprey" ]
+    },
+
+    {
+      "id": "asset-19",
+      "branch": "AF",
+      "name": "KC-46 Pegasus",
+      "type": "tanker",
+      "image": "images/kc46.jpg",
+      "imageAlt": "Large gray 2-engine jet with a long, tapered pipe extending out the back",
+      "aliases": [ "KC46", "KC-46", "pegasus" ]
+    },
+
+    {
+      "id": "asset-20",
+      "branch": "AF",
+      "name": "KC-135 Stratotanker",
+      "type": "tanker",
+      "image": "images/kc135.jpg",
+      "imageAlt": "Light gray 2-engine jet with a long pipe extending out the back",
+      "aliases": [ "KC135", "KC-135", "stratotanker" ]
+    },
+
+    {
+      "id": "asset-21",
+      "branch": "AF",
+      "name": "HH-60 Pave Hawk",
+      "type": "helicopter",
+      "image": "images/hh60.jpg",
+      "imageAlt": "Gray helicopter with a large forward-facing cannon",
+      "aliases": [ "HH60", "HH-60", "pave hawk" ]
+    },
+
+    {
+      "id": "asset-22",
+      "branch": "AF",
+      "name": "UH-1N Iroquois",
+      "type": "helicopter",
+      "image": "images/uh1n.jpg",
+      "imageAlt": "Small gray helicopter with open side doors",
+      "aliases": [ "UH1N", "UH-1N", "iroquois", "huey" ]
+    },
+
+    {
+      "id": "asset-23",
+      "branch": "AF",
+      "name": "T-6 Texan",
+      "type": "trainer",
+      "image": "images/t6.jpg",
+      "imageAlt": "Small blue and silver propeller aircraft with a red stripe",
+      "aliases": [ "T6", "T-6", "texan" ]
+    },
+
+    {
+      "id": "asset-24",
+      "branch": "SF",
+      "name": "Global Positioning System",
+      "type": "satellite",
+      "image": "images/gps.jpg",
+      "imageAlt": "Rectangular satellite with a set of small instruments pointed at Earth",
+      "aliases": [ "GPS" ]
+    },
+
+    {
+      "id": "asset-25",
+      "branch": "SF",
+      "name": "Defense Meterological Satellite Program",
+      "type": "satellite",
+      "image": "images/dmsp.jpg",
+      "imageAlt": "Large bronze satellite with a long antenna off the top",
+      "aliases": [ "DMSP" ]
+    },
+
+    {
+      "id": "asset-26",
+      "branch": "SF",
+      "name": "Geosynchronous Space Situational Awareness Program",
+      "type": "satellite",
+      "image": "images/gssap.jpg",
+      "imageAlt": "Cube-shaped gold satellites with stubby solar panel arrays orbiting Earth",
+      "aliases": [ "GSSAP" ]
+    },
+
+    {
+      "id": "asset-27",
+      "branch": "SF",
+      "name": "Defense Support System",
+      "type": "satellite",
+      "image": "images/dsp.jpg",
+      "imageAlt": "Cylindrical satellite with a hollow tube on its nose and inclined solar panels in back",
+      "aliases": [ "DSP" ]
+    },
+
+    {
+      "id": "asset-28",
+      "branch": "SF",
+      "name": "Military Strategic and Tactical Relay",
+      "type": "satellite",
+      "image": "images/milstar.jpg",
+      "imageAlt": "Satellite composed of 4 rectangular modules with several prominent sensors and a large solar array",
+      "aliases": [ "MILSTAR" ]
+    },
+
+    {
+      "id": "asset-29",
+      "branch": "SF",
+      "name": "Counter Communications System",
+      "type": "ground based",
+      "image": "images/ccs.jpg",
+      "imageAlt": "Large white flatbed truck with a large satellie dish on the bed",
+      "aliases": [ "CCS" ]
+    }
+
+]

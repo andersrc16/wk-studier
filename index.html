@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Warrior Knowledge Study</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="top">
+        <h1>Warrior Knowledge</h1>
+        <p>Study tool for AFROTC cadets</p>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Choose categories</h2>
+            <div class="row"><button class="link" id="all">Select all</button><button class="link" id="none">Clear</button></div>
+            <div id="cats" class="cats"></div>
+            <h2>Study mode</h2>
+            <div class="modes">
+                <label class="mode"><input type="radio" name="mode" value="flashcards" checked><span>Flashcards<small>Flip, then mark what you knew</small></span></label>
+                <label class="mode off"><input type="radio" name="mode" value="quiz" disabled><span>Quiz<small>Coming soon</small></span></label>
+            </div>
+            <button id="start" class="primary" disabled>Select a category</button>
+            <p id="msg" role="status"></p>
+        </section>
+
+        <section id="study" hidden>
+            <div class="bar-row"><button class="link" id="back">Exit</button><span id="count"></span></div>
+            <div class="bar"><i id="fill"></i></div>
+            <div class="card" id="card" role="button" tabindex="0" aria-label="Flip card">
+                <div class="inner">
+                    <div class="face front"><span class="tag" id="ctag"></span><img id="qimg" alt="" hidden><p id="q"></p></div>
+                    <div class="face back"><div id="a"></div></div>
+                </div>
+            </div>
+            <p class="hint">Tap the card or press Space to flip. Left arrow = missed, right arrow = got it.</p>
+            <div class="actions" id="actions" hidden>
+                <button class="miss" id="miss">Missed it</button>
+                <button class="got" id="got">Got it</button>
+            </div>
+        </section>
+
+        <section id="results" class="center" hidden>
+            <h2>Round complete</h2>
+            <p class="score" id="score"></p>
+            <p id="summary"></p>
+            <button class="primary" id="redo">Review missed cards</button>
+            <button class="ghost" id="home2">Back to home</button>
+        </section>
+    </main>
+    <footer>
+        <p>Unofficial study tool. Not affiliated with or endorsed by the U.S. Air Force or AFROTC.</p>
+        <p>Created by C/3C Liam Anderson. AFROTC Detachment 665, University of Cincinnati, Ohio.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

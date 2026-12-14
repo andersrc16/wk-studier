@@ -1,0 +1,20 @@
+Questions Formatting Guide
+
+questions.json
+{
+    "id": 1,
+    "category": "category",
+    "question": "question?",
+    "answers": ["<Most Desired Answer>", "<correct answer, all lowercase and no spaces>", "other correct answers",...]
+}
+
+assets.json
+{
+  "id": "asset-1",
+  "branch": "AF/SF",
+  "name":  "B-21 Raider", > properly capitalized; designation hyphen number space name
+  "type": "bomber",
+  "image": "images/img.jpg",
+  "imageAlt": "image description",
+  "aliases": [ "B21", "B-21", "raider" ] > no hyphen, hyphen, name (lowercase)
+}

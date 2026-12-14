@@ -1,0 +1,185 @@
+[
+
+  {
+    "id": 1,
+    "category": "Chain of Command",
+    "question": "President of the United States",
+    "answers": [ "The Honorable Donald J Trump", "thehonorabledonaldjtrump" ]
+  },
+
+  {
+    "id": 2,
+    "category": "Chain of Command",
+    "question": "Secretary of War",
+    "answers": [ "The Honorable Peter B Hegseth", "thehonorablepeterbhegseth" ]
+  },
+
+  {
+    "id": 3,
+    "category": "Chain of Command",
+    "question": "Secretary of the Air Force",
+    "answers": [ "The Honorable Dr Troy E Meink", "thehonorabledrtroyemeink" ]
+  },
+
+  {
+    "id": 4,
+    "category": "Chain of Command",
+    "question": "Chairman of the Joint Chiefs of Staff",
+    "answers": [ "General Dan Kaine", "generaldankaine" ]
+  },
+
+  {
+    "id": 5,
+    "category": "Chain of Command",
+    "question": "Chief of Staff of the Air Force",
+    "answers": [ "General Kenneth S Wilsbach", "generalkennethswilsbach" ]
+  },
+
+  {
+    "id": 6,
+    "category": "Chain of Command",
+    "question": "Chief of Space Operations",
+    "answers": [ "Lieutenant General Douglas A Schiess", "lieutenantgeneraldouglasaschiess" ]
+  },
+
+  {
+    "id": 7,
+    "category": "Chain of Command",
+    "question": "Air Education and Training Command Commander",
+    "answers": [ "Lieutenant General Clark J Quinn", "lieutenantgeneralclarkjquinn" ]
+  },
+
+  {
+    "id": 8,
+    "category": "Chain of Command",
+    "question": "Air Force Accessions Center Commander",
+    "answers": [ "Brigadier General Jeffery W Nelson", "brigadiergeneraljefferywnelson" ]
+  },
+
+  {
+    "id": 9,
+    "category": "Chain of Command",
+    "question": "HOLM Center Commander",
+    "answers": [ "Brigadier General Christopher T Lay", "brigadiergeneralchristophertlay" ]
+  },
+
+  {
+    "id": 10,
+    "category": "Chain of Command",
+    "question": "AFROTC Commander",
+    "answers": [ "Colonel Michael J Fleming", "colonelmichaeljfleming" ]
+  },
+
+  {
+    "id": 11,
+    "category": "Chain of Command",
+    "question": "Northeast Region Commander",
+    "answers": [ "Colonel Frank Welton", "colonelfrankwelton" ]
+  },
+
+  {
+    "id": 12,
+    "category": "Chain of Command",
+    "question": "Southeast Region Commander",
+    "answers": [ "Colonel Michael King", "colonelmichaelking" ]
+  },
+
+  {
+    "id": 13,
+    "category": "Chain of Command",
+    "question": "Southwest Region Commander",
+    "answers": [ "Colonel Gregory Cyrus", "colonelgregorycyrus" ]
+  },
+
+  {
+    "id": 14,
+    "category": "Chain of Command",
+    "question": "Northeast Region Commander",
+    "answers": [ "Colonel Sandra Coble", "colonelsandracoble" ]
+  },
+
+  {
+    "id": 15,
+    "category": "Major/Field Commands",
+    "question": "Air Combat Command (ACC)",
+    "answers": [ "Joint Base Langley-Eustis, VA" ]
+  },
+
+  {
+    "id": 16,
+    "category": "Major/Field Commands",
+    "question": "Air Education and Training Command (AETC)",
+    "answers": [ "Joint Base San Antonio-Randolph, TX" ]
+  },
+
+  {
+    "id": 17,
+    "category": "Major/Field Commands",
+    "question": "Air Force Materiel Command (AFMC)",
+    "answers": [ "Wright-Patterson AFB, OH" ]
+  },
+
+  {
+    "id": 18,
+    "category": "Major/Field Commands",
+    "question": "Air Force Reserve Command (AFRC)",
+    "answers": [ "Robins AFB, GA" ]
+  },
+
+  {
+    "id": 19,
+    "category": "Major/Field Commands",
+    "question": "Air Force Special Operations Command (AFSOC)",
+    "answers": [ "Hurlburt Field, FL" ]
+  },
+
+  {
+    "id": 20,
+    "category": "Major/Field Commands",
+    "question": "Air Mobility Command (AMC)",
+    "answers": [ "Scott AFB, IL" ]
+  },
+
+  {
+    "id": 21,
+    "category": "Major/Field Commands",
+    "question": "USAF Europe & USAF Africa",
+    "answers": [ "Ramstein AB, Germany" ]
+  },
+
+  {
+    "id": 22,
+    "category": "Major/Field Commands",
+    "question": "Pacific Air Forces (PACAF)",
+    "answers": [ "Joint Base Pearl HArbor-Hickam, HI" ]
+  },
+
+  {
+    "id": 23,
+    "category": "Major/Field Commands",
+    "question": "Air Force Global Strike Command (AFGSC)",
+    "answers": [ "Barksdale AFB, LA" ]
+  },
+
+  {
+    "id": 24,
+    "category": "Major/Field Commands",
+    "question": "SF Combat Forces Command (CFC)",
+    "answers": [ "Peterson SFB, CO" ]
+  },
+
+  {
+    "id": 25,
+    "category": "Major/Field Commands",
+    "question": "SF Space Systems Command (SSC)",
+    "answers": [ "Los Angeles AFB, CA" ]
+  },
+
+  {
+    "id": 26,
+    "category": "Major/Field Commands",
+    "question": "SF Space Training and Readiness Command (STARCOM)",
+    "answers": [ "Patrick SFB, FL" ]
+  }
+
+]
