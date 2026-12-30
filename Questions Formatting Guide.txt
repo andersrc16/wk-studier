@@ -8,6 +8,8 @@ questions.json
     "answers": ["<Most Desired Answer>", "<correct answer, all lowercase and no spaces>", "other correct answers",...]
 }
 
+dates: ["Day Month Year", "MMDDYYYY", "DDMMYYYY", "Month Day, Year"]
+
 assets.json
 {
   "id": "asset-1",

@@ -94,7 +94,7 @@
   {
     "id": 14,
     "category": "Chain of Command",
-    "question": "Northeast Region Commander",
+    "question": "Northwest Region Commander",
     "answers": [ "Colonel Sandra Coble", "colonelsandracoble" ]
   },
 
@@ -143,7 +143,7 @@
   {
     "id": 21,
     "category": "Major/Field Commands",
-    "question": "USAF Europe & USAF Africa",
+    "question": "USAF Europe and USAF Africa",
     "answers": [ "Ramstein AB, Germany" ]
   },
 
@@ -180,6 +180,97 @@
     "category": "Major/Field Commands",
     "question": "SF Space Training and Readiness Command (STARCOM)",
     "answers": [ "Patrick SFB, FL" ]
+  },
+
+  {
+    "id": 27,
+    "category": "General Knowledge",
+    "question": "United States of America Birthday",
+    "answers": [ "4 July 1776", "07041776", "04071776", "July 4, 1776" ]
+  },
+
+  {
+    "id": 28,
+    "category": "General Knowledge",
+    "question": "Air Force Birthday",
+    "answers": [ "18 September 1947", "09181947", "18091947", "September 18, 1947" ]
+  },
+
+  {
+    "id": 29,
+    "category": "General Knowledge",
+    "question": "Space Force Birthday",
+    "answers": [ "20 December 2019", "12202019", "20122019", "December 20, 2019" ]
+  },
+
+  {
+    "id": 30,
+    "category": "General Knowledge",
+    "question": "Cadet Honor Code",
+    "answers": [ "We will not lie, steal, or cheat, nor tolerate among us anyone who does." ]
+  },
+
+  {
+    "id": 31,
+    "category": "General Knowledge",
+    "question": "Air Force Core Values",
+    "answers": [ "Integrity First, Service Before Self, Excellence In All We Do." ]
+  },
+
+  {
+    "id": 32,
+    "category": "General Knowledge",
+    "question": "Guardian Values",
+    "answers": [ "Character, Connection, Commitment, Courage" ]
+  },
+
+  {
+    "id": 33,
+    "category": "General Knowledge",
+    "question": "Armistice Day",
+    "answers": [ "11 November 1918", "11111918", "November 11, 1918" ]
+  },
+
+  {
+    "id": 34,
+    "category": "General Knowledge",
+    "question": "Victory In Europe Day",
+    "answers": [ "8 May 1945", "05081945", "08051945", "May 8, 1945" ]
+  },
+
+  {
+    "id": 35,
+    "category": "General Knowledge",
+    "question": "Victory Over Japan Day",
+    "answers": [ "14 August 1945", "08141945", "14081945", "August 14, 1945" ]
+  },
+
+  {
+    "id": 36,
+    "category": "Airman Foundational Competencies",
+    "question": "Developing Self",
+    "answers": [ "Accountability", "Perseverance", "Communication", "Decision Making", "Information Seeking", "Flexibility", "Resilience", "Initiative", "Self-control" ]
+  },
+
+  {
+    "id": 37,
+    "category": "Airman Foundational Competencies",
+    "question": "Developing Others",
+    "answers": [ "Teamwork", "Develops People", "Service Mindset", "Leadership" ]
+  },
+
+  {
+    "id": 38,
+    "category": "Airman Foundational Competencies",
+    "question": "Developing Ideas",
+    "answers": [ "Analytical Thinking", "Digital Literacy", "Creative Thinking", "Fostering Innovation", "Influence" ]
+  },
+
+  {
+    "id": 39,
+    "category": "Airman Foundational Competencies",
+    "question": "Developing Orgs",
+    "answers": [ "Resource Management", "Results Focused", "Change Management", "Strategic Thinking", "Precision" ]
   }
 
 ]

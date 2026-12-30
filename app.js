@@ -8,7 +8,7 @@ window.addEventListener('error', e => {
 let all = [], deck = [], i = 0, missed = [], flipped = false, busy = false;
 
 const cat = q => q.category || 'Uncategorized';
-const show = id => ['home', 'study', 'results'].forEach(s => $(s).hidden = s !== id);
+const show = id => ['home', 'study', 'results', 'test', 'tresults'].forEach(s => $(s).hidden = s !== id);
 const selected = () => [...document.querySelectorAll('#cats input:checked')].map(c => c.value);
 const norm = t => String(t).toLowerCase().replace(/[^a-z0-9]/g, '');
 const shuffle = a => {
@@ -27,7 +27,8 @@ const toCard = a => ({
   question: '',
   image: a.image,
   imageAlt: a.imageAlt,
-  answers: [a.name]
+  answers: [a.name],
+  asset: true, name: a.name, type: a.type, branch: a.branch, aliases: a.aliases || [] // used by test mode
 });
 
 async function loadAssets() {
@@ -158,7 +159,7 @@ function finish() {
   $('score').textContent = `${n - missed.length} / ${n}`;
   $('summary').textContent = missed.length
     ? `You missed ${missed.length}. Review them while they're fresh.`
-    : 'You knew every card. Outstanding work, cadet.';
+    : 'You knew every card.';
   $('redo').hidden = !missed.length;
   show('results');
 }

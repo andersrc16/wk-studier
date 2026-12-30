@@ -1,58 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Warrior Knowledge Study</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warrior Knowledge Study</title>
+<link rel="icon" type="image/png" href="/images/usaflogo2.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="test-mode.css">
 </head>
 <body>
-    <header class="top">
-        <h1>Warrior Knowledge</h1>
-        <p>Study tool for AFROTC cadets</p>
-    </header>
-    <main>
-        <section id="home">
-            <h2>Choose categories</h2>
-            <div class="row"><button class="link" id="all">Select all</button><button class="link" id="none">Clear</button></div>
-            <div id="cats" class="cats"></div>
-            <h2>Study mode</h2>
-            <div class="modes">
-                <label class="mode"><input type="radio" name="mode" value="flashcards" checked><span>Flashcards<small>Flip, then mark what you knew</small></span></label>
-                <label class="mode off"><input type="radio" name="mode" value="quiz" disabled><span>Quiz<small>Coming soon</small></span></label>
-            </div>
-            <button id="start" class="primary" disabled>Select a category</button>
-            <p id="msg" role="status"></p>
-        </section>
+<header class="top">
+  <h1>Warrior Knowledge</h1>
+  <p>Study tool for AFROTC cadets</p>
+</header>
+<main>
+  <section id="home">
+    <h2>Choose categories</h2>
+    <div class="row"><button class="link" id="all">Select all</button><button class="link" id="none">Clear</button></div>
+    <div id="cats" class="cats"></div>
+    <h2>Study mode</h2>
+    <div class="modes">
+      <label class="mode"><input type="radio" name="mode" value="flashcards" checked><span>Flashcards<small>Flip, then mark what you knew</small></span></label>
+      <label class="mode"><input type="radio" name="mode" value="test"><span>Test<small>Multiple choice and free response</small></span></label>
+    </div>
+    <div id="topts" hidden>
+      <h2>Test options</h2>
+      <div class="trow">
+        <label>Multiple choice <input type="number" id="nmc" min="0" value="5"></label>
+        <label>Free response <input type="number" id="nfr" min="0" value="5"></label>
+      </div>
+      <p id="tcap" role="status"></p>
+      <div class="trow">
+        <label><input type="checkbox" id="typo"> Allow one-letter typos</label>
+        <label><input type="checkbox" id="init"> Allow missing middle initials</label>
+      </div>
+      <div class="trow">
+        <span>Show answers:</span>
+        <label><input type="radio" name="fb" value="each" checked> After each question</label>
+        <label><input type="radio" name="fb" value="end"> At the end</label>
+      </div>
+    </div>
+    <button id="start" class="primary" disabled>Select a category</button>
+    <p id="msg" role="status"></p>
+  </section>
 
-        <section id="study" hidden>
-            <div class="bar-row"><button class="link" id="back">Exit</button><span id="count"></span></div>
-            <div class="bar"><i id="fill"></i></div>
-            <div class="card" id="card" role="button" tabindex="0" aria-label="Flip card">
-                <div class="inner">
-                    <div class="face front"><span class="tag" id="ctag"></span><img id="qimg" alt="" hidden><p id="q"></p></div>
-                    <div class="face back"><div id="a"></div></div>
-                </div>
-            </div>
-            <p class="hint">Tap the card or press Space to flip. Left arrow = missed, right arrow = got it.</p>
-            <div class="actions" id="actions" hidden>
-                <button class="miss" id="miss">Missed it</button>
-                <button class="got" id="got">Got it</button>
-            </div>
-        </section>
+  <section id="study" hidden>
+    <div class="bar-row"><button class="link" id="back">Exit</button><span id="count"></span></div>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="card" id="card" role="button" tabindex="0" aria-label="Flip card">
+      <div class="inner">
+        <div class="face front"><span class="tag" id="ctag"></span><img id="qimg" alt="" hidden><p id="q"></p></div>
+        <div class="face back"><div id="a"></div></div>
+      </div>
+    </div>
+    <p class="hint">Tap the card or press Space to flip. Left arrow = missed, right arrow = got it.</p>
+    <div class="actions" id="actions" hidden>
+      <button class="miss" id="miss">Missed it</button>
+      <button class="got" id="got">Got it</button>
+    </div>
+  </section>
 
-        <section id="results" class="center" hidden>
-            <h2>Round complete</h2>
-            <p class="score" id="score"></p>
-            <p id="summary"></p>
-            <button class="primary" id="redo">Review missed cards</button>
-            <button class="ghost" id="home2">Back to home</button>
-        </section>
-    </main>
-    <footer>
-        <p>Unofficial study tool. Not affiliated with or endorsed by the U.S. Air Force or AFROTC.</p>
-        <p>Created by C/3C Liam Anderson. AFROTC Detachment 665, University of Cincinnati, Ohio.</p>
-    </footer>
-    <script src="app.js"></script>
+  <section id="test" hidden>
+    <div class="bar-row"><button class="link" id="tquit">Exit</button><span id="tcount"></span></div>
+    <div class="bar"><i id="tfill"></i></div>
+    <div class="tq">
+      <span id="ttag"></span>
+      <img id="timg" alt="" hidden>
+      <p id="tprompt"></p>
+      <div id="tchoices" class="choices"></div>
+      <input id="tinput" type="text" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your answer" hidden>
+      <p id="tfeed" role="status"></p>
+      <button class="primary" id="tnext" disabled>Next</button>
+    </div>
+  </section>
+
+  <section id="tresults" class="center" hidden>
+    <h2>Test complete</h2>
+    <p class="score" id="tscore"></p>
+    <p id="tpct"></p>
+    <ol id="treview"></ol>
+    <button class="primary" id="tagain">Take another test</button>
+    <button class="ghost" id="thome">Back to home</button>
+  </section>
+
+  <section id="results" class="center" hidden>
+    <h2>Round complete</h2>
+    <p class="score" id="score"></p>
+    <p id="summary"></p>
+    <button class="primary" id="redo">Review missed cards</button>
+    <button class="ghost" id="home2">Back to home</button>
+  </section>
+</main>
+<footer>
+    <p>Unofficial study tool. Not affiliated with or endorsed by the U.S. Air Force or AFROTC.</p>
+    <p>Created by C/3C Liam Anderson. AFROTC Detachment 665, University of Cincinnati, Ohio.</p>
+</footer><script src="app.js"></script><script src="test.js"></script>
 </body>
 </html>
